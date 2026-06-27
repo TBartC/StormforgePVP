@@ -1,0 +1,12 @@
+## Interface: 20400
+## Title: StormforgePvP
+## Notes: Stormforge PvP UI for WoW TBC 2.4.3
+## Author: RichSteini
+## Version: 1.0.0
+## SavedVariables: StormforgePvPSaved
+
+embeds.xml
+locales.xml
+
+StormforgePvP.lua
+StormforgePvP.xml

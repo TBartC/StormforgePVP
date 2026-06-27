@@ -1,0 +1,5 @@
+<Bindings>
+    <Binding name="Stormforge PvP UI Toggle" header="STORMFORGEPVP" Category="ADDONS">
+        ToggleStormforgePvP()
+    </Binding>
+</Bindings>

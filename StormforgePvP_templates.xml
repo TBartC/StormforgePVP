@@ -1,0 +1,99 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\FrameXML\UI.xsd">
+    <Button name="StormforgePvPArenaFrameListboxButtonTemplate" virtual="true">
+        <Size>
+            <AbsDimension x="315" y="16"/>
+        </Size>
+        <Layers>
+            <Layer level="BACKGROUND">
+                <FontString name="$parentStatus" inherits="GameFontNormal">
+                    <Anchors>
+                        <Anchor point="RIGHT">
+                            <Offset>
+                                <AbsDimension x="-10" y="0"/>
+                            </Offset>
+                        </Anchor>
+                    </Anchors>
+                </FontString>
+            </Layer>
+        </Layers>
+        <Scripts>
+            <OnLoad>
+                getglobal(this:GetName().."Highlight"):SetVertexColor(1.0, 0.82, 0);
+            </OnLoad>
+            <OnClick>
+                StormforgePvPArenaFrameListboxButton_OnClick(this:GetID());
+            </OnClick>
+            <OnLeave>
+                GameTooltip:Hide();
+            </OnLeave>
+        </Scripts>
+        <HighlightTexture name="$parentHighlight" file="Interface\Buttons\UI-Listbox-Highlight2" alphaMode="ADD"/>
+        <ButtonText name="$parentText">
+            <Size>
+                <AbsDimension x="0" y="0"/>
+            </Size>
+            <Anchors>
+                <Anchor point="LEFT">
+                    <Offset>
+                        <AbsDimension x="5" y="1"/>
+                    </Offset>
+                </Anchor>
+            </Anchors>
+        </ButtonText>
+        <NormalFont inherits="GameFontNormal" justifyH="LEFT"/>
+        <HighlightFont inherits="GameFontHighlight" justifyH="LEFT"/>
+    </Button>
+    <Button name="StormforgePvPBattlefieldFrameListboxButtonTemplate" virtual="true">
+        <Size>
+            <AbsDimension x="315" y="16"/>
+        </Size>
+        <Layers>
+            <Layer level="BACKGROUND">
+                <FontString name="$parentStatus" inherits="GameFontNormal">
+                    <Anchors>
+                        <Anchor point="RIGHT">
+                            <Offset>
+                                <AbsDimension x="-10" y="0"/>
+                            </Offset>
+                        </Anchor>
+                    </Anchors>
+                </FontString>
+            </Layer>
+        </Layers>
+        <Scripts>
+            <OnLoad>
+                getglobal(this:GetName().."Highlight"):SetVertexColor(1.0, 0.82, 0);
+            </OnLoad>
+            <OnClick>
+                StormforgePvPBattlefieldFrameListboxButton_OnClick(this:GetID());
+            </OnClick>
+            <OnLeave>
+                GameTooltip:Hide();
+            </OnLeave>
+        </Scripts>
+        <HighlightTexture name="$parentHighlight" file="Interface\Buttons\UI-Listbox-Highlight2" alphaMode="ADD"/>
+        <ButtonText name="$parentText">
+            <Size>
+                <AbsDimension x="0" y="0"/>
+            </Size>
+            <Anchors>
+                <Anchor point="LEFT">
+                    <Offset>
+                        <AbsDimension x="5" y="1"/>
+                    </Offset>
+                </Anchor>
+            </Anchors>
+        </ButtonText>
+        <NormalFont inherits="GameFontNormal" justifyH="LEFT"/>
+        <HighlightFont inherits="GameFontHighlight" justifyH="LEFT"/>
+    </Button>
+    <Button name="StormforgePvPFrameTabButtonTemplate" inherits="CharacterFrameTabButtonTemplate" virtual="true">
+		<Scripts>
+			<OnClick>
+				PanelTemplates_Tab_OnClick(StormforgePvPFrame);
+				StormforgePvPFrame_OnShow();
+			</OnClick>
+		</Scripts>
+	</Button>
+</Ui>
